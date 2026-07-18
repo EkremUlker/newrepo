@@ -1,0 +1,120 @@
+2026-07-12 09:07:00,848 [INFO] WebApp:190 - Connection lost
+2026-07-12 09:22:11,327 [INFO] WebApp:187 - Connection restablished
+2026-07-12 13:51:36,206 [WARN] IP:2251 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,207 [WARN] IP:2251 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,207 [WARN] IP:2251 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,208 [WARN] IP:2251 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,208 [WARN] IP:2251 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,208 [WARN] IP:2251 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,208 [WARN] IP:2251 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,208 [WARN] IP:2251 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,208 [WARN] IP:2251 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,208 [WARN] IP:2251 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,209 [WARN] IP:2251 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,209 [WARN] IP:2251 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,209 [WARN] IP:2251 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,210 [WARN] IP:2251 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,210 [WARN] IP:2251 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,210 [WARN] IP:2251 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,211 [WARN] IP:2251 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,211 [WARN] IP:2251 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,211 [WARN] IP:2251 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,213 [WARN] IP:2251 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,213 [WARN] IP:2251 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,213 [WARN] IP:2251 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,213 [WARN] IP:2251 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,213 [WARN] IP:2251 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,213 [WARN] IP:2251 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,214 [WARN] IP:2251 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,214 [WARN] IP:2251 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,214 [WARN] IP:2251 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,214 [WARN] IP:2251 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,215 [WARN] IP:2251 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,215 [WARN] IP:2251 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,215 [WARN] IP:2251 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,316 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-07-12 13:51:36,386 [WARN] IP:2251 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,386 [WARN] IP:2251 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,386 [WARN] IP:2251 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,386 [WARN] IP:2251 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,387 [WARN] IP:2251 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,438 [WARN] IP:2251 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,438 [WARN] IP:2251 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,438 [WARN] IP:2251 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,439 [WARN] IP:2251 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,439 [WARN] IP:2251 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,439 [WARN] IP:2251 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,439 [WARN] IP:2251 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,439 [WARN] IP:2251 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,439 [WARN] IP:2251 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,439 [WARN] IP:2251 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,439 [WARN] IP:2251 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,439 [WARN] IP:2251 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,440 [WARN] IP:2251 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,440 [WARN] IP:2251 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,440 [WARN] IP:2251 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:36,440 [WARN] IP:2251 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:37,201 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 1022886040 Bytes (2074083328)
+2026-07-12 13:51:40,429 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 1158277088 Bytes (2074083328)
+2026-07-12 13:51:40,830 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: FDCAN
+2026-07-12 13:51:40,830 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2026-07-12 13:51:40,830 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2026-07-12 13:51:40,830 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2026-07-12 13:51:40,831 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2026-07-12 13:51:40,832 [INFO] CodeGenerator:896 - code generatio: config db path: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\
+2026-07-12 13:51:40,835 [WARN] IP:2251 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,835 [WARN] IP:2251 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,835 [WARN] IP:2251 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,835 [WARN] IP:2251 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,835 [WARN] IP:2251 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,835 [WARN] IP:2251 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,836 [WARN] IP:2251 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,836 [WARN] IP:2251 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,836 [WARN] IP:2251 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,836 [WARN] IP:2251 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,836 [WARN] IP:2251 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,836 [WARN] IP:2251 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,836 [WARN] IP:2251 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,836 [WARN] IP:2251 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,837 [WARN] IP:2251 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:40,837 [WARN] IP:2251 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2026-07-12 13:51:41,049 [INFO] CodeEngine:255 - oldGeneratedFile, C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\MXTmpFiles\license.tmp_save
+2026-07-12 13:51:41,364 [INFO] CodeEngine:279 - Generated code: C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\MXTmpFiles\license.tmp
+2026-07-12 13:51:41,462 [INFO] CodeEngine:255 - oldGeneratedFile, C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\MXTmpFiles\gpio.tmp_save
+2026-07-12 13:51:41,654 [INFO] CodeEngine:279 - Generated code: C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\MXTmpFiles\gpio.tmp
+2026-07-12 13:51:41,869 [INFO] CodeEngine:255 - oldGeneratedFile, C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Src\stm32g4xx_it.c_save
+2026-07-12 13:51:42,242 [INFO] CodeEngine:279 - Generated code: C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Src\stm32g4xx_it.c
+2026-07-12 13:51:42,276 [INFO] CodeEngine:255 - oldGeneratedFile, C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Inc\stm32g4xx_it.h_save
+2026-07-12 13:51:42,384 [INFO] CodeEngine:279 - Generated code: C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Inc\stm32g4xx_it.h
+2026-07-12 13:51:42,436 [INFO] CodeEngine:255 - oldGeneratedFile, C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Src\stm32g4xx_hal_msp.c_save
+2026-07-12 13:51:42,629 [INFO] CodeEngine:279 - Generated code: C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Src\stm32g4xx_hal_msp.c
+2026-07-12 13:51:42,656 [INFO] CodeEngine:255 - oldGeneratedFile, C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\MXTmpFiles\system.tmp_save
+2026-07-12 13:51:42,759 [INFO] CodeEngine:279 - Generated code: C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\MXTmpFiles\system.tmp
+2026-07-12 13:51:42,811 [INFO] CodeEngine:311 - oldGeneratedFile, C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Inc\stm32g4xx_hal_conf.h_save
+2026-07-12 13:51:42,955 [INFO] CodeEngine:335 - Generated code: C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Inc\stm32g4xx_hal_conf.h
+2026-07-12 13:51:43,000 [WARN] IPConfigManager:3034 - Warning: the RefConfig RCC_CommonPeriphClockConfig is not available in your config.xml file
+2026-07-12 13:51:43,062 [INFO] CodeEngine:255 - oldGeneratedFile, C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Inc\main.h_save
+2026-07-12 13:51:43,217 [INFO] CodeEngine:279 - Generated code: C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Inc\main.h
+2026-07-12 13:51:43,257 [INFO] CodeEngine:255 - oldGeneratedFile, C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Src\main.c_save
+2026-07-12 13:51:43,453 [INFO] CodeEngine:279 - Generated code: C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\Core\Src\main.c
+2026-07-12 13:51:43,969 [INFO] ProjectBuilder:3289 - Time for Copy HAL[1] : 283mS.
+2026-07-12 13:51:43,975 [INFO] ProjectBuilder:4876 - Project Generator version: 4.5.0-RC5
+2026-07-12 13:51:44,100 [INFO] ConfigFileManager:1579 - The Die is : DIE469
+2026-07-12 13:51:45,416 [INFO] ProjectBuilder:5154 - Time for Generating toolchain IDE Files: 1442mS.
+2026-07-12 13:51:45,419 [INFO] ProjectBuilder:3146 - Time for Copy CMSIS : 0mS.
+2026-07-12 13:51:45,422 [INFO] ProjectBuilder:3146 - Time for Copy CMSIS : 0mS.
+2026-07-12 22:46:48,096 [INFO] WebApp:190 - Connection lost
+2026-07-12 22:47:38,006 [INFO] WebApp:187 - Connection restablished
+2026-07-12 22:48:06,320 [INFO] WebApp:190 - Connection lost
+2026-07-12 22:48:06,816 [INFO] WebApp:187 - Connection restablished

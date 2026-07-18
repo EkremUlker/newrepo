@@ -1,0 +1,48 @@
+!SESSION 2026-07-11 19:35:54.712 -----------------------------------------------
+eclipse.buildId=Version 1.17.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=tr_TR
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data C:\MainFolder\MainProject\SoftWare
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-07-11 19:36:28.418
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-07-11 19:36:28.421
+!MESSAGE Log4j2 initialized with config file C:\MainFolder\MainProject\SoftWare\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-07-11 19:36:33.487
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-11 19:49:41.040
+!MESSAGE Indexed 'CAN_Bus_01' (19 sources, 81 headers) in 4.75 sec: 4,934 declarations; 21,050 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0077%)
+!SESSION 2026-07-13 21:37:47.056 -----------------------------------------------
+eclipse.buildId=Version 1.17.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=tr_TR
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-07-13 21:38:27.267
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-07-13 21:38:27.270
+!MESSAGE Log4j2 initialized with config file C:\MainFolder\MainProject\SoftWare\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-07-13 21:38:37.153
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2026-07-17 22:12:36.365 -----------------------------------------------
+eclipse.buildId=Version 1.17.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=tr_TR
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-07-17 22:13:18.650
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-07-17 22:13:18.652
+!MESSAGE Log4j2 initialized with config file C:\MainFolder\MainProject\SoftWare\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-07-17 22:13:30.584
+!MESSAGE Started RMI Server, listening on port 41337

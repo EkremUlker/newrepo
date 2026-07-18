@@ -1,0 +1,17 @@
+13:52:13 **** Incremental Build of configuration Debug for project CAN_Bus_01 ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32G474xx -c -I../Core/Inc -I../Drivers/STM32G4xx_HAL_Driver/Inc -I../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "CAN_Bus_01.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\MainFolder\MainProject\SoftWare\CAN_Bus_01\STM32G474RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="CAN_Bus_01.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: CAN_Bus_01.elf
+ 
+arm-none-eabi-size  CAN_Bus_01.elf 
+arm-none-eabi-objdump -h -S CAN_Bus_01.elf  > "CAN_Bus_01.list"
+   text	   data	    bss	    dec	    hex	filename
+  10944	     12	   1764	  12720	   31b0	CAN_Bus_01.elf
+Finished building: default.size.stdout
+ 
+Finished building: CAN_Bus_01.list
+ 
+
+13:52:15 Build Finished. 0 errors, 0 warnings. (took 1s.767ms)
+
